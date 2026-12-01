@@ -1,186 +1,393 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Fabiana Hueb Abdala | Psicanálise e Escrita</title>
-    <meta name="description" content="Psicanalista em São Paulo. Atendimento de adolescentes e adultos. Autora de 'Algo Aquém das Palavras' e 'Tornar-se Psicanalista'.">
-    <meta name="author" content="Fabiana Hueb Abdala">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <style>
-        body { 
-            font-family: 'Georgia', serif; 
-            line-height: 1.6; 
-            color: #333; 
-            max-width: 800px; 
-            margin: 0 auto; 
-            padding: 20px; 
-            background-color: #fcfcfc; 
-        }
-        
-        header { text-align: center; padding: 40px 0; border-bottom: 1px solid #eee; }
+  <title>Fabiana Hueb Abdala | Psicóloga e Psicanalista Online</title>
+  <meta name="description" content="Fabiana Hueb Abdala, psicóloga e psicanalista. Atendimento online em português para adultos brasileiros no exterior e no Brasil.">
+  <meta name="author" content="Fabiana Hueb Abdala">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#263b35">
 
-        .foto-perfil { 
-            display: block; 
-            margin: 0 auto 20px auto; 
-            width: 180px; 
-            height: 180px;
-            object-fit: cover;
-            border-radius: 50%; 
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-            border: 3px solid #6a1b9a;
-        }
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fabiana Hueb Abdala | Psicóloga e Psicanalista">
+  <meta property="og:description" content="Atendimento psicológico e psicanalítico online em português para adultos.">
+  <meta property="og:url" content="https://fabianahueb.com.br/">
 
-        h1 { font-size: 2.2em; margin-bottom: 5px; color: #6a1b9a; }
-        .subtitulo { margin: 0; font-weight: bold; color: #4a148c; font-size: 1.2em; }
-        .localizacao { color: #666; font-size: 0.9em; margin-top: 5px; font-style: italic; }
+  <style>
+    :root {
+      --ink: #27332f;
+      --muted: #65716b;
+      --green: #29483d;
+      --green-dark: #20382f;
+      --gold: #b69a68;
+      --paper: #fbfaf7;
+      --white: #ffffff;
+      --line: #e6e2d9;
+      --soft: #f1efe8;
+    }
 
-        h2 { color: #6a1b9a; margin-top: 40px; border-bottom: 1px solid #eee; padding-bottom: 10px; font-size: 1.6em; }
-        h3 { color: #4a148c; margin-top: 25px; font-size: 1.3em; }
+    * { box-sizing: border-box; }
 
-        .book-item { 
-            margin-bottom: 25px; 
-            padding: 20px; 
-            border-left: 5px solid #6a1b9a; 
-            background: #fff; 
-            box-shadow: 2px 2px 10px rgba(0,0,0,0.05);
-            border-radius: 0 8px 8px 0;
-        }
+    html { scroll-behavior: smooth; }
 
-        .tag-novo { 
-            background: #6a1b9a; 
-            color: #fff; 
-            padding: 2px 10px; 
-            font-size: 0.7em; 
-            border-radius: 4px; 
-            margin-left: 8px;
-            display: inline-block;
-            vertical-align: middle;
-            font-weight: bold;
-        }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+      font-size: 17px;
+    }
 
-        .link-compra {
-            display: inline-block;
-            margin-left: 10px;
-            font-size: 0.85em;
-            color: #6a1b9a;
-            text-decoration: underline;
-        }
+    a { color: inherit; }
 
-        .contact-info { 
-            background: #f3e5f5; 
-            padding: 30px; 
-            border-radius: 12px; 
-            margin-top: 40px; 
-            border: 1px solid #e1bee7; 
-            text-align: center;
-        }
+    .container {
+      width: min(100% - 40px, 980px);
+      margin: 0 auto;
+    }
 
-        .btn-ensaio {
-            display: inline-block;
-            padding: 15px 30px;
-            margin: 30px 0;
-            background-color: transparent;
-            color: #6a1b9a;
-            border: 2px solid #6a1b9a;
-            text-decoration: none;
-            transition: 0.3s;
-            font-weight: bold;
-            border-radius: 4px;
-        }
-        .btn-ensaio:hover {
-            background-color: #6a1b9a;
-            color: #fff;
-        }
+    .topline {
+      height: 5px;
+      background: var(--gold);
+    }
 
-        .whatsapp-link {
-            display: inline-block;
-            margin-top: 15px;
-            background: #25d366;
-            color: white !important;
-            padding: 12px 25px;
-            border-radius: 50px;
-            font-weight: bold;
-            text-decoration: none;
-            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
-        }
+    header {
+      padding: 58px 0 48px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(180deg, #f4f1e9 0%, var(--paper) 100%);
+    }
 
-        @media (max-width: 600px) {
-            h1 { font-size: 1.8em; }
-            .foto-perfil { width: 150px; height: 150px; }
-            .btn-ensaio { width: 100%; box-sizing: border-box; }
-        }
-    </style>
+    .foto-perfil {
+      display: block;
+      width: 158px;
+      height: 158px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--white);
+      box-shadow: 0 5px 22px rgba(28, 42, 35, .13);
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--green-dark);
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.15;
+      font-weight: normal;
+      letter-spacing: -.5px;
+    }
+
+    .profession {
+      margin: 13px 0 5px;
+      color: var(--green);
+      font-family: Arial, sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .location {
+      margin: 0;
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: .9rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px 28px;
+      padding: 17px 10px;
+      border-bottom: 1px solid var(--line);
+      font-family: Arial, sans-serif;
+      font-size: .88rem;
+    }
+
+    nav a {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    main { padding: 18px 0 60px; }
+
+    section {
+      padding: 30px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      color: var(--green);
+      font-size: clamp(1.55rem, 3vw, 2rem);
+      font-weight: normal;
+      line-height: 1.25;
+    }
+
+    h3 {
+      margin: 0 0 8px;
+      color: var(--green-dark);
+      font-size: 1.2rem;
+      font-weight: normal;
+    }
+
+    p { margin: 0 0 15px; }
+
+    .intro {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 42px 0 30px;
+      font-size: 1.12rem;
+    }
+
+    .intro p { margin-bottom: 17px; }
+
+    .eyebrow {
+      margin-bottom: 10px;
+      color: var(--gold);
+      font-family: Arial, sans-serif;
+      font-size: .76rem;
+      font-weight: bold;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .audience {
+      padding: 28px 30px;
+      background: var(--soft);
+      border-left: 3px solid var(--gold);
+    }
+
+    .audience p:last-child { margin-bottom: 0; }
+
+    .service-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .service {
+      padding: 23px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+    }
+
+    .service p:last-child { margin-bottom: 0; }
+
+    .note {
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .books {
+      display: grid;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .book {
+      padding: 20px 22px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+    }
+
+    .book strong { color: var(--green-dark); }
+
+    .book p {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: .96rem;
+    }
+
+    .book a {
+      display: inline-block;
+      margin-top: 9px;
+      color: var(--green);
+      font-family: Arial, sans-serif;
+      font-size: .9rem;
+      font-weight: bold;
+    }
+
+    .essay-link {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 19px;
+      border: 1px solid var(--green);
+      border-radius: 3px;
+      color: var(--green);
+      font-family: Arial, sans-serif;
+      font-size: .9rem;
+      text-decoration: none;
+    }
+
+    .essay-link:hover {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    .contact {
+      margin-top: 36px;
+      padding: 38px 25px;
+      background: var(--green-dark);
+      color: var(--white);
+      text-align: center;
+      border-radius: 5px;
+    }
+
+    .contact h2 { color: var(--white); }
+    .contact p { color: #e8ece8; }
+
+    .whatsapp {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 14px 24px;
+      border-radius: 3px;
+      background: var(--gold);
+      color: #17251f;
+      font-family: Arial, sans-serif;
+      font-size: .95rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .whatsapp:hover { background: #c8ad7b; }
+
+    footer {
+      padding: 28px 20px 38px;
+      color: var(--muted);
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: .78rem;
+    }
+
+    @media (max-width: 650px) {
+      .container { width: min(100% - 30px, 980px); }
+      header { padding: 42px 0 35px; }
+      .foto-perfil { width: 138px; height: 138px; }
+      nav { gap: 9px 18px; }
+      .service-list { grid-template-columns: 1fr; }
+      .intro { padding-top: 30px; }
+      .audience { padding: 22px; }
+    }
+  </style>
 </head>
+
 <body>
+  <div class="topline"></div>
 
-<header>
-    <img src="fabi-hueb.jpg" alt="Fabiana Hueb Abdala" class="foto-perfil">
-    <h1>Fabiana Hueb Abdala</h1>
-    <p class="subtitulo">Psicanalista e Escritora</p>
-    <p class="localizacao">São Paulo</p>
-</header>
-
-<section class="content-section">
-    <p>Sou Fabiana Hueb Abdala, psicóloga formada em 1983 pela Universidade de Uberaba, Minas Gerais. Realizei formação psicanalítica no Instituto Sedes Sapientiae (SP). Atuo no atendimento de adolescentes e adultos desde 2011.</p>
-    <p>A escrita e a prática clínica entrelaçam-se na minha trajetória, resultando em livros de contos, ensaios e romance. A formação continuada me coloca em participação permanente em eventos acadêmicos e culturais.</p>
-</section>
-
-<section class="content-section">
-    <h2>Psicanálise (Online e Presencial)</h2>
-    <p>Um espaço de escuta ética para compreender o sofrimento psíquico e seus sentidos.</p>
-
-    <h3>1. Entrevista de escuta e orientação</h3>
-    <p>Encontro único de 50 minutos para impasses emergenciais ou decisões específicas.</p>
-
-    <h3>2. Processo Breve</h3>
-    <p>Indicado para momentos de transição, luto, mudanças profissionais ou reorganizações subjetivas.</p>
-
-    <h3>3. Análise</h3>
-    <p>Trabalho contínuo de elaboração e sustentação do processo subjetivo, sem prazo determinado.</p>
-</section>
-
-<section class="content-section" style="text-align: center;">
-    <h2>A Escrita como Escuta</h2>
-    <p>A escuta clínica encontrou na palavra escrita um espaço de elaboração e criação.</p>
-    
-    <a href="ensaio.pdf" target="_blank" class="btn-ensaio">
-        Ler Ensaio: O Sujeito Diante do Algoritmo
-    </a>
-
-    <div style="text-align: left;">
-        <div class="book-item">
-            <strong>📖 Algo Aquém das Palavras</strong> 
-            <span class="tag-novo">Lançamento</span>
-            <a href="https://amzn.to/49qFi4Y" target="_blank" class="link-compra">(Comprar na Amazon)</a>
-            <p>Um romance que explora o que resiste à nomeação e habita nos silêncios e entrelinhas da ficção.</p>
-        </div>
-
-        <div class="book-item">
-            <strong>📖 Sonho do Jabuti</strong>
-            <p>Contos que capturam instantes em que o inconsciente se manifesta de forma surpreendente através de narrativas breves.</p>
-        </div>
-
-        <div class="book-item">
-            <strong>📖 Tornar-se Psicanalista em Passos Simples e 90 Anos de Prática</strong>
-            <p>Um percurso rigoroso e humano sobre a transmissão da psicanálise, honrando décadas de construção de conhecimento.</p>
-        </div>
+  <header>
+    <div class="container">
+      <img src="fabi-hueb.jpg" alt="Retrato de Fabiana Hueb Abdala" class="foto-perfil">
+      <h1>Fabiana Hueb Abdala</h1>
+      <p class="profession">Psicóloga · Psicanalista · Escritora</p>
+      <p class="location">São Paulo, Brasil · Atendimento online</p>
     </div>
-</section>
+  </header>
 
-<section class="contact-info">
-    <h2>Contato</h2>
-    <p>Para agendar uma conversa ou saber mais sobre o meu trabalho:</p>
-    <a href="https://wa.me/5511992001896" class="whatsapp-link" target="_blank">
-        Enviar Mensagem via WhatsApp
-    </a>
-    <p style="margin-top: 15px; font-size: 0.9em; color: #666;">São Paulo, Brasil</p>
-</section>
+  <nav aria-label="Navegação principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#atendimento">Atendimento</a>
+    <a href="#escrita">Livros e escrita</a>
+    <a href="#contato">Contato</a>
+  </nav>
 
-<footer style="text-align: center; padding: 40px; font-size: 0.8em; color: #999;">
+  <main class="container">
+    <section id="sobre" class="intro">
+      <p class="eyebrow">Experiência clínica e escuta psicanalítica</p>
+      <h2>Um espaço para falar, elaborar e compreender o que você está vivendo.</h2>
+
+      <p>Sou psicóloga formada pela Universidade de Uberaba, em 1983, e realizei formação psicanalítica no Instituto Sedes Sapientiae, em São Paulo. Atuo clinicamente desde 2002, com atendimento de adultos.</p>
+
+      <p>Meu trabalho é orientado pela escuta psicanalítica e pela atenção à singularidade de cada pessoa. A experiência clínica, a formação continuada e a escrita fazem parte de uma trajetória dedicada à investigação da subjetividade humana.</p>
+    </section>
+
+    <section class="audience">
+      <p class="eyebrow">Atendimento online em português</p>
+      <h2>Para brasileiros que vivem no exterior e no Brasil</h2>
+      <p>O atendimento online pode oferecer um espaço de escuta em português para adultos que vivem em outros países ou estão longe de sua cidade de origem. A distância geográfica não elimina a importância de poder falar a partir da própria língua e da própria história.</p>
+      <p>O atendimento é realizado mediante agendamento prévio. A possibilidade de atendimento a pessoas residentes em cada país deve ser confirmada no contato inicial, considerando as normas profissionais aplicáveis.</p>
+    </section>
+
+    <section id="atendimento">
+      <p class="eyebrow">Modalidades de trabalho</p>
+      <h2>Atendimento psicológico e psicanálise</h2>
+      <p>Cada percurso começa pela compreensão da demanda e das questões que levaram à busca por atendimento. A proposta de trabalho é conversada a partir desse primeiro encontro.</p>
+
+      <div class="service-list">
+        <article class="service">
+          <h3>Entrevista de escuta e orientação</h3>
+          <p>Encontro de 50 minutos voltado a uma questão específica, a um momento de impasse ou à necessidade de organizar e compreender uma situação que esteja causando sofrimento.</p>
+        </article>
+
+        <article class="service">
+          <h3>Atendimento psicológico</h3>
+          <p>Um espaço de acompanhamento e elaboração de questões emocionais, relacionais e de momentos de mudança na vida.</p>
+        </article>
+
+        <article class="service">
+          <h3>Processo breve</h3>
+          <p>Trabalho focal, com atenção a uma questão delimitada, como transições, mudanças profissionais ou reorganizações pessoais.</p>
+        </article>
+
+        <article class="service">
+          <h3>Processo psicanalítico</h3>
+          <p>Um trabalho contínuo de escuta e elaboração, que considera a história, os conflitos e os sentidos singulares da experiência de cada pessoa.</p>
+        </article>
+      </div>
+
+      <p class="note" style="margin-top:18px;">A modalidade de atendimento é definida após a compreensão da demanda e uma conversa inicial.</p>
+    </section>
+
+    <section id="escrita">
+      <p class="eyebrow">Literatura e pensamento</p>
+      <h2>A escrita como outra forma de investigação da experiência humana</h2>
+      <p>A prática clínica e a literatura se encontram no interesse pela palavra, pelos silêncios e pelas dimensões da experiência que nem sempre encontram expressão imediata.</p>
+
+      <a href="ensaio.pdf" target="_blank" rel="noopener noreferrer" class="essay-link">
+        Ler o ensaio: O Sujeito Diante do Algoritmo
+      </a>
+
+      <div class="books">
+        <article class="book">
+          <strong>Algo Aquém das Palavras</strong>
+          <p>Romance que explora o que resiste à nomeação e habita os silêncios e as entrelinhas da ficção.</p>
+          <a href="https://amzn.to/49qFi4Y" target="_blank" rel="noopener noreferrer">Comprar na Amazon</a>
+        </article>
+
+        <article class="book">
+          <strong>Sonho do Jabuti</strong>
+          <p>Livro de contos que acompanha momentos em que o inesperado irrompe na experiência cotidiana.</p>
+        </article>
+
+        <article class="book">
+          <strong>Tornar-se Psicanalista em Passos Simples e 90 Anos de Prática</strong>
+          <p>Uma reflexão sobre a formação e a transmissão da psicanálise.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="contact">
+      <p class="eyebrow">Primeiro contato</p>
+      <h2>Vamos conversar sobre sua busca por atendimento?</h2>
+      <p>Entre em contato pelo WhatsApp para informações e agendamento de uma primeira conversa.</p>
+      <a class="whatsapp" href="https://wa.me/5511992001896" target="_blank" rel="noopener noreferrer">
+        Entrar em contato pelo WhatsApp
+      </a>
+      <p style="margin:18px 0 0;font-size:.9rem;">São Paulo, Brasil</p>
+    </section>
+  </main>
+
+  <footer>
     &copy; 2026 Fabiana Hueb Abdala. Todos os direitos reservados.
-</footer>
-
+  </footer>
 </body>
 </html>
